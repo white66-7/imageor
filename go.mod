@@ -1,4 +1,4 @@
-module tone-check
+module github.com/white66-7/imageor
 
 go 1.27.4
 
@@ -8,4 +8,4 @@ require (
 	github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
 )
 
-require golang.org/x/image v0.0.0-20191009234506-e7c1f5e7dbb8 // indirect
+require golang.org/x/image v0.49.0 // indirect
